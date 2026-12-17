@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bimbingan dan Konsultasi Belajar Nurul Fikri</title>
+<style>
+:root{--navy:#15395f;--navy2:#0e2d4d;--blue:#2864a5;--bg:#f2f5f9;--ink:#23364d;--muted:#718096;--line:#e3e9f0;--green:#168653}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+.layout{display:flex;min-height:100vh}.sidebar{width:260px;background:var(--navy);color:#fff;padding:24px 16px;flex-shrink:0}
+.brand{display:flex;align-items:center;gap:12px;padding:4px 8px 24px;border-bottom:1px solid #ffffff30}
+.logo{width:48px;height:48px;border-radius:12px;background:white;color:var(--navy);display:grid;place-items:center;font-weight:900;font-size:21px}
+.brand strong{display:block;font-size:16px;line-height:1.3}.brand small{color:#c2d4e8;letter-spacing:1.5px;font-size:10px}
+.navtitle{font-size:10px;letter-spacing:2px;color:#a9c0d9;font-weight:800;margin:25px 10px 10px}
+.nav button{width:100%;border:0;background:transparent;color:#dce8f5;text-align:left;padding:12px;border-radius:9px;font-size:14px;font-weight:650;cursor:pointer;margin:2px 0}
+.nav button:hover,.nav button.active{background:#ffffff22;color:white}
+.note{font-size:11px;line-height:1.5;color:#d5e3f1;background:#ffffff15;padding:12px;border-radius:10px;margin-top:26px}
+main{flex:1;min-width:0;padding:30px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}
+h1{font-size:27px;margin:0 0 6px;color:var(--navy)}.sub{color:var(--muted);font-size:13px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px;box-shadow:0 3px 14px #20344d08}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.stat{background:white;border:1px solid var(--line);border-radius:13px;padding:18px}.stat span{color:var(--muted);font-size:12px}.stat b{display:block;font-size:28px;color:var(--navy);margin-top:7px}
+h2{font-size:17px;margin:0 0 15px}h3{font-size:14px;margin:0 0 12px}
+button,.btn{border:0;border-radius:9px;padding:10px 14px;background:var(--blue);color:white;font-weight:700;cursor:pointer;font-size:13px}
+button.secondary{background:#eaf1f9;color:#245486}button.success{background:var(--green)}button.ghost{background:#f1f4f8;color:#3e536a}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #dce4ed;border-radius:9px;background:#fff;color:var(--ink);font:inherit;font-size:13px}
+textarea{min-height:155px;resize:vertical;line-height:1.5}.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.field label{font-size:12px;font-weight:700;color:#52657a}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left}th{background:#f5f8fb;color:#607186;font-size:11px}
+.pill{display:inline-block;padding:5px 9px;border-radius:20px;background:#fff3d8;color:#986313;font-size:11px;font-weight:700}.pill.done{background:#e4f5ec;color:#167448}
+.hidden{display:none!important}.hint{background:#eff5fb;border-radius:9px;padding:12px;color:#526a83;font-size:12px;line-height:1.5;margin-top:12px}
+.queueitem{display:grid;grid-template-columns:1.4fr .8fr 1fr auto;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}
+.small{font-size:11px;color:var(--muted)}.empty{text-align:center;padding:28px;color:var(--muted);font-size:13px}
+footer{color:#98a4b3;font-size:11px;text-align:center;padding:15px}
+@media(max-width:900px){.sidebar{width:215px}.stats{grid-template-columns:repeat(2,1fr)}main{padding:20px}}
+@media(max-width:650px){.layout{display:block}.sidebar{width:100%;padding:14px}.brand{padding-bottom:12px}.nav{display:flex;overflow:auto;gap:5px}.navtitle,.note{display:none}.nav button{white-space:nowrap;width:auto}.stats{grid-template-columns:repeat(2,1fr)}main{padding:15px}.grid2{grid-template-columns:1fr}.queueitem{grid-template-columns:1fr 1fr}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">NF</div><div><strong>BIMBINGAN DAN<br>KONSULTASI BELAJAR</strong><small>NURUL FIKRI</small></div></div>
+ <div class="navtitle">WORKSPACE</div><nav class="nav">
+  <button class="active" data-page="dashboard">▦ &nbsp; Dashboard</button>
+  <button data-page="students">♙ &nbsp; Data Siswa</button>
+  <button data-page="queue">☷ &nbsp; Antrean Pengiriman</button>
+  <button data-page="templates">✎ &nbsp; Template Pesan</button>
+ </nav>
+ <div class="note">Versi awal GitHub Pages. Data tersimpan di browser perangkat ini. Jangan gunakan data pribadi siswa sungguhan pada repository atau perangkat bersama.</div>
+</aside>
+<main>
+ <div class="top"><div><h1 id="pageTitle">Dashboard Pengiriman</h1><div class="sub">Pusat pengelolaan data siswa, reminder tes, dan pengiriman hasil melalui WhatsApp.</div></div><span class="small">Nurul Fikri</span></div>
+ <section id="dashboard">
+  <div class="stats">
+   <div class="stat"><span>Total siswa</span><b id="total">0</b></div><div class="stat"><span>Siswa aktif</span><b id="active">0</b></div><div class="stat"><span>Aktivitas ditandai</span><b id="sent">0</b></div><div class="stat"><span>Antrean saat ini</span><b id="pending">0</b></div>
+  </div>
+  <div class="grid2">
+   <div class="panel"><h2>Mulai dari sini</h2><div class="actions"><button onclick="showPage('students')">Kelola Data Siswa</button><button class="secondary" onclick="showPage('queue')">Buat Antrean</button><button class="secondary" onclick="showPage('templates')">Edit Template Pesan</button></div><div class="hint">Urutan penggunaan: masukkan data siswa → buat antrean → buka WhatsApp → periksa pesan → kirim → tandai sudah dikirim.</div></div>
+   <div class="panel"><h2>Impor database siswa</h2><p class="small">Pilih file CSV. Kolom yang dikenali: No NF, Nama Siswa, No HP, HP Pembayaran, Kelas, Cabang.</p><input id="csvFile" type="file" accept=".csv,text/csv"><div class="actions" style="margin-top:12px"><button onclick="importCSV()">Impor CSV</button><button class="ghost" onclick="downloadCSVTemplate()">Unduh contoh CSV</button></div></div>
+  </div>
+  <div class="panel"><h2>Aktivitas terbaru</h2><div id="recent" class="empty">Belum ada aktivitas.</div></div>
+ </section>
+ <section id="students" class="hidden">
+  <div class="panel"><h2>Impor data siswa</h2><div class="grid2"><div class="field"><label>File database CSV</label><input id="csvFile2" type="file" accept=".csv,text/csv"></div><div class="field"><label>&nbsp;</label><button onclick="importCSV('csvFile2')">Impor CSV</button></div></div><div class="hint">Untuk versi awal ini gunakan CSV UTF-8. Template kolom dapat diunduh dari Dashboard.</div></div>
+  <div class="panel"><div class="top"><h2>Daftar Siswa</h2><button class="secondary" onclick="addStudent()">+ Tambah siswa</button></div><div class="grid2"><div class="field"><label>Cari nama / nomor NF / nomor HP</label><input id="searchStudent" placeholder="Ketik nama siswa..." oninput="renderStudents()"></div><div class="field"><label>Filter cabang</label><select id="branchFilter" onchange="renderStudents()"><option value="">Semua cabang</option></select></div></div><div class="tablewrap"><table><thead><tr><th>No NF</th><th>Nama</th><th>HP Siswa</th><th>HP Orang Tua</th><th>Kelas</th><th>Cabang</th><th>Aksi</th></tr></thead><tbody id="studentRows"></tbody></table></div></div>
+ </section>
+ <section id="queue" class="hidden">
+  <div class="panel"><h2>Buat antrean pengiriman</h2><div class="grid2"><div class="field"><label>Jenis pesan</label><select id="msgType"><option>Rapor SNBT</option><option>Hasil Tes Evaluasi</option><option>Reminder Tes Formatif</option><option>Hasil Tes Formatif</option><option>Reminder Tes Pemantapan Materi</option><option>Hasil Tes Pemantapan Materi</option></select></div><div class="field"><label>Penerima</label><select id="recipient"><option value="parent">Orang tua / HP pembayaran</option><option value="student">Siswa</option></select></div></div><div class="field"><label>Pilih siswa (bisa pilih beberapa)</label><input id="queueSearch" placeholder="Cari nama siswa..." oninput="renderPickList()"></div><div id="pickList" class="tablewrap"></div><div class="actions" style="margin-top:14px"><button onclick="createQueue()">Buat antrean terpilih</button></div></div>
+  <div class="panel"><h2>Daftar antrean</h2><div class="small" style="margin-bottom:12px">Buka chat WhatsApp satu per satu. Setelah pesan benar-benar terkirim, klik Tandai sudah dikirim.</div><div id="queueList"></div></div>
+ </section>
+ <section id="templates" class="hidden">
+  <div class="panel"><h2>Editor template pesan</h2><div class="field"><label>Jenis pesan</label><select id="templateType" onchange="loadTemplate()"><option>Rapor SNBT</option><option>Hasil Tes Evaluasi</option><option>Reminder Tes Formatif</option><option>Hasil Tes Formatif</option><option>Reminder Tes Pemantapan Materi</option><option>Hasil Tes Pemantapan Materi</option></select></div><div class="field"><label>Isi pesan (dapat diedit)</label><textarea id="templateText"></textarea></div><div class="hint">Variabel: {nama_siswa}, {no_nf}, {kelas}, {cabang}. Teks akan disesuaikan saat antrean dibuat.</div><button onclick="saveTemplate()">Simpan template</button></div>
+ </section>
+ <footer>© Bimbingan dan Konsultasi Belajar Nurul Fikri · Versi awal</footer>
+</main>
+</div>
+<script>
+const KEY='nf_students_v1', QKEY='nf_queue_v1', TKEY='nf_templates_v1', AKEY='nf_activity_v1';
+let students=JSON.parse(localStorage.getItem(KEY)||'[]'), queue=JSON.parse(localStorage.getItem(QKEY)||'[]'), templates=JSON.parse(localStorage.getItem(TKEY)||'{}'), activity=JSON.parse(localStorage.getItem(AKEY)||'[]');
+const types=['Rapor SNBT','Hasil Tes Evaluasi','Reminder Tes Formatif','Hasil Tes Formatif','Reminder Tes Pemantapan Materi','Hasil Tes Pemantapan Materi'];
+function save(){localStorage.setItem(KEY,JSON.stringify(students));localStorage.setItem(QKEY,JSON.stringify(queue));localStorage.setItem(TKEY,JSON.stringify(templates));localStorage.setItem(AKEY,JSON.stringify(activity));updateStats()}
+function showPage(p){['dashboard','students','queue','templates'].forEach(x=>document.getElementById(x).classList.toggle('hidden',x!==p));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));document.getElementById('pageTitle').textContent=({dashboard:'Dashboard Pengiriman',students:'Data Siswa',queue:'Antrean Pengiriman',templates:'Template Pesan'})[p];if(p==='students')renderStudents();if(p==='queue'){renderPickList();renderQueue()}if(p==='templates')loadTemplate()}
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>showPage(b.dataset.page));
+function updateStats(){document.getElementById('total').textContent=students.length;document.getElementById('active').textContent=students.filter(s=>s.aktif!=='Tidak').length;document.getElementById('sent').textContent=queue.filter(q=>q.done).length;document.getElementById('pending').textContent=queue.filter(q=>!q.done).length;document.getElementById('recent').textContent=activity.length?activity.slice(-5).reverse().join(' · '):'Belum ada aktivitas.'}
+function norm(s){return (s||'').toString().trim()}
+function parseCSV(text){let rows=[],row=[],cell='',q=false;for(let i=0;i<text.length;i++){let c=text[i];if(c==='"'&&q&&text[i+1]==='"'){cell+='"';i++}else if(c==='"')q=!q;else if(c===','&&!q){row.push(cell);cell=''}else if((c==='\n'||c==='\r')&&!q){if(c==='\r'&&text[i+1]==='\n')i++;row.push(cell);if(row.some(x=>x.trim()))rows.push(row);row=[];cell=''}else cell+=c}row.push(cell);if(row.some(x=>x.trim()))rows.push(row);return rows}
+function importCSV(id='csvFile'){let f=document.getElementById(id).files[0];if(!f){alert('Pilih file CSV terlebih dahulu.');return}let r=new FileReader();r.onload=()=>{let rows=parseCSV(r.result);if(rows.length<2){alert('CSV tidak berisi data.');return}let h=rows[0].map(x=>x.trim().toLowerCase());let find=(...names)=>h.findIndex(x=>names.includes(x));let ix={nf:find('no nf','no. nf','no'),name:find('nama siswa','nama'),hp:find('no hp','hp siswa','nomor hp'),parent:find('hp pembayaran','no hp pembayaran','hp orang tua','no hp orang tua'),kelas:find('kelas','nama kelas'),branch:find('cabang','lokasi'),aktif:find('aktif','status')};if(ix.name<0){alert('Kolom Nama Siswa tidak ditemukan.');return}let count=0;rows.slice(1).forEach(a=>{let s={nf:norm(a[ix.nf]),name:norm(a[ix.name]),hp:norm(a[ix.hp]),parent:norm(a[ix.parent]),kelas:norm(a[ix.kelas]),branch:norm(a[ix.branch]),aktif:ix.aktif<0?'Ya':norm(a[ix.aktif])||'Ya'};if(s.name&&!students.some(x=>x.nf&&x.nf===s.nf)){students.push(s);count++}});save();renderStudents();alert(count+' siswa berhasil diimpor.');};r.readAsText(f,'UTF-8')}
+function renderStudents(){let term=(document.getElementById('searchStudent')?.value||'').toLowerCase(),branch=document.getElementById('branchFilter')?.value||'';let branches=[...new Set(students.map(s=>s.branch).filter(Boolean))];let sel=document.getElementById('branchFilter');if(sel){let old=sel.value;sel.innerHTML='<option value="">Semua cabang</option>'+branches.map(b=>`<option>${esc(b)}</option>`).join('');sel.value=branches.includes(old)?old:'';branch=sel.value}let list=students.filter(s=>(!branch||s.branch===branch)&&[s.name,s.nf,s.hp,s.parent].join(' ').toLowerCase().includes(term));document.getElementById('studentRows').innerHTML=list.map((s)=>`<tr><td>${esc(s.nf)}</td><td><b>${esc(s.name)}</b></td><td>${esc(s.hp)}</td><td>${esc(s.parent)}</td><td>${esc(s.kelas)}</td><td>${esc(s.branch)}</td><td><button class="ghost" onclick="deleteStudent('${encodeURIComponent(s.nf)}','${encodeURIComponent(s.name)}')">Hapus</button></td></tr>`).join('')||'<tr><td colspan="7" class="empty">Belum ada data siswa.</td></tr>'}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function addStudent(){let name=prompt('Nama siswa:');if(!name)return;students.push({nf:prompt('Nomor NF:')||'',name,hp:prompt('Nomor HP siswa (opsional):')||'',parent:prompt('Nomor HP orang tua:')||'',kelas:prompt('Kelas:')||'',branch:prompt('Cabang:')||'',aktif:'Ya'});save();renderStudents()}
+function deleteStudent(nf,name){if(!confirm('Hapus data siswa ini?'))return;let i=students.findIndex(s=>s.nf===decodeURIComponent(nf)&&s.name===decodeURIComponent(name));if(i>=0)students.splice(i,1);save();renderStudents()}
+function downloadCSVTemplate(){let blob=new Blob(['No NF,Nama Siswa,No HP,HP Pembayaran,Kelas,Cabang,Aktif\n'],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Template_Data_Siswa_Nurul_Fikri.csv';a.click();URL.revokeObjectURL(a.href)}
+function renderPickList(){let t=(document.getElementById('queueSearch')?.value||'').toLowerCase();let arr=students.filter(s=>s.name.toLowerCase().includes(t)||s.nf.toLowerCase().includes(t));document.getElementById('pickList').innerHTML=arr.map((s,i)=>`<label style="display:flex;gap:9px;padding:8px;border-bottom:1px solid #eee;font-size:12px"><input type="checkbox" class="pick" data-i="${students.indexOf(s)}" style="width:auto">${esc(s.name)} <span class="small">${esc(s.nf)} · ${esc(s.branch)}</span></label>`).join('')||'<div class="empty">Impor data siswa terlebih dahulu.</div>'}
+function createQueue(){let selected=[...document.querySelectorAll('.pick:checked')].map(x=>students[+x.dataset.i]);if(!selected.length){alert('Pilih minimal satu siswa.');return}let type=document.getElementById('msgType').value,recipient=document.getElementById('recipient').value;selected.forEach(s=>{let phone=recipient==='parent'?s.parent:s.hp;if(!phone){activity.push('Nomor penerima kosong: '+s.name);return}queue.push({id:Date.now()+Math.random(),name:s.name,nf:s.nf,kelas:s.kelas,branch:s.branch,phone:phone,type,recipient,done:false})});save();renderQueue();alert('Antrean dibuat.');}
+function renderQueue(){document.getElementById('queueList').innerHTML=queue.map(q=>`<div class="queueitem"><div><b>${esc(q.name)}</b><div class="small">${esc(q.nf)} · ${esc(q.branch)}</div></div><div>${esc(q.recipient==='parent'?'Orang tua':'Siswa')}<div class="small">${esc(q.type)}</div></div><div>${esc(q.phone)}<div><span class="pill ${q.done?'done':''}">${q.done?'Sudah dikirim':'Belum dikirim'}</span></div></div><div class="actions"><button class="secondary" onclick="openWA('${q.id}')">Buka WhatsApp</button>${q.done?'':`<button class="success" onclick="markDone('${q.id}')">Tandai terkirim</button>`}</div></div>`).join('')||'<div class="empty">Belum ada antrean.</div>'}
+function defaultTemplate(type){return type==='Rapor SNBT'?'Assalamu’alaikum Bapak/Ibu Orang Tua/Wali dari {nama_siswa}.\\n\\nKami sampaikan Rapor SNBT ananda sebagai bahan evaluasi perkembangan belajar. Mohon Bapak/Ibu berkenan memeriksa hasil tersebut dan mendiskusikannya bersama ananda.\\n\\nTerima kasih atas perhatian dan kerja samanya.\\n\\nSalam,\\nBimbingan dan Konsultasi Belajar Nurul Fikri.':`Assalamu’alaikum Bapak/Ibu.\\n\\nKami informasikan mengenai {nama_siswa} (No. NF: {no_nf}, Kelas: {kelas}) dari cabang {cabang}.\\n\\n[Silakan sesuaikan isi pesan ${type} di sini.]\\n\\nTerima kasih.\\nBimbingan dan Konsultasi Belajar Nurul Fikri.`}
+function loadTemplate(){let t=document.getElementById('templateType').value;document.getElementById('templateText').value=templates[t]||defaultTemplate(t)}
+function saveTemplate(){templates[document.getElementById('templateType').value]=document.getElementById('templateText').value;save();alert('Template berhasil disimpan pada browser ini.')}
+function openWA(id){let q=queue.find(x=>String(x.id)===String(id));if(!q)return;let s=students.find(x=>x.nf===q.nf&&x.name===q.name)||{};let msg=templates[q.type]||defaultTemplate(q.type);msg=msg.replaceAll('{nama_siswa}',q.name).replaceAll('{no_nf}',q.nf||'-').replaceAll('{kelas}',q.kelas||'-').replaceAll('{cabang}',q.branch||'-');let phone=q.phone.replace(/\D/g,'');if(phone.startsWith('0'))phone='62'+phone.slice(1);if(!phone.startsWith('62'))phone='62'+phone;window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(msg),'_blank');activity.push('Chat WhatsApp dibuka: '+q.name+' ('+q.type+')');save()}
+function markDone(id){let q=queue.find(x=>String(x.id)===String(id));if(!q)return;q.done=true;activity.push('Ditandai terkirim: '+q.name+' ('+q.type+')');save();renderQueue()}
+loadTemplate();updateStats();
+</script>
+</body></html>
